@@ -10,7 +10,7 @@ done
 tailscale_ip=$(/render/tailscale ip)
 echo "Tailscale is up at IP ${tailscale_ip}"
 
-socat TCP4-LISTEN:80,fork,reuseaddr SOCKS5:127.0.0.1:1055:100.66.66.66:8000 &
+socat TCP4-LISTEN:80,fork,reuseaddr SOCKS5:127.0.0.1:1055:100.66.66.66:80 &
 SOCAT_PID=$!
 
 wait ${PID} ${SOCAT_PID}
