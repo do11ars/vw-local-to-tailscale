@@ -20,7 +20,6 @@ RUN apt-get -qq update \
   && :
 
 RUN echo "+search +short" > /root/.digrc
-RUN chmod +x run-tailscale.sh && chmod +x install-tailscale.sh
 COPY run-tailscale.sh /render/
 
 COPY install-tailscale.sh /tmp
